@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quezon City University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <section class="sub-header">
+        <nav>  
+            <a href="index.html"><img src="images/qcu-logo.png" alt="Quezon City University"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times-circle" onclick="hideMenu()"></i>
+                <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSE</a></li>
+                <li><a href="events.html">EVENTS</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class=" fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>Events / Announcements</h1>
+    </section>
+
+    <!--Events-->
+
+    <section class="events">
+        <div class="row">
+            <div class="events1">
+                <img src="images/quezon-city-orientation.jpg" alt="">
+                <h2>QCU STUDENTS' ORIENTATION 2025-2026</h2>
+                <p>Embarking on a New Adventure: Welcome to Your Future!</p>
+                <br>
+                <p>Quezon City University (QCU) is set to welcome its incoming students through the QCU Students' Orientation 2025-2026 on August 26, 2025 (Tuesday).</p>
+                <br>
+                <p>This annual program is specially designed to guide freshmen and transferee students as they begin their academic journey at QCU. More than just an introduction to the university, the orientation is a gateway to discovering the campus culture, academic resources, and support systems that will help students thrive in their chosen fields of study.</p>
+                <br>
+                <p>As participants embark on this new chapter, the orientation highlights the boundless opportunities, meaningful challenges, and transformational experiences that await them. It is a time to meet peers, connect with mentors, and begin the exciting process of personal and intellectual growth. Each step taken at QCU brings students closer to achieving their aspirations and making an impact on the community and beyond.</p>
+                <br>
+                <p>The program underscores QCU's commitment to fostering a nurturing environment where students feel welcomed, prepared, and inspired to excel—true to the university's vision of being a “Tahanan ng Husay at Talino.”</p>
+        </div>
+    </section>
+
+    <!--Footer-->
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <i class="fa fa-map-marker" aria-hidden="true"> 673 Quirino Highway, San Bartolome, Novaliches, Quezon City</i>
+        <br> <i class="fa fa-phone" aria-hidden="true"> (02) 8806-3049</i>
+        <div class="icons">
+            <a href="https://www.facebook.com/qcu1994" target="_blank">
+            <i class="fa fa-facebook"></i>
+            </a>
+            <a href="https://x.com/qcutimes" target="_blank">
+            <i class="fa fa-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com/quezoncityu/" target="_blank">
+            <i class="fa fa-instagram"></i>
+            </a>
+        </div>
+        <p>© 2025 Quezon City University</p>
+    </section>
+
+    <!--JavaScript for Toggle Menu-->
+
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

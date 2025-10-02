@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quezon City University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <section class="sub-header">
+        <nav>  
+            <a href="index.html"><img src="images/qcu-logo.png" alt="Quezon City University"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times-circle" onclick="hideMenu()"></i>
+                <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSE</a></li>
+                <li><a href="events.html">EVENTS</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class=" fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>About Us</h1>
+    </section>
+
+    <!--About Us Section-->
+
+    <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+                <h1>Quezon City University</h1>
+                <p>Quezon City University (QCU), formerly known as Quezon City Polytechnic University (QCPU), is a city government-funded university in Quezon City, Philippines. It was established on March 1, 1994, as the Quezon City Polytechnic, offering technical and vocational courses. It was renamed as Quezon City Polytechnic University when it was elevated into university status in 2001. Twenty years later in 2021, QCPU was renamed Quezon City University.</p>
+                <a href="" class="hero-btn red-btn">Explore Now</a>
+            </div>
+            <div class="about-col">
+                <img src="images/about-us-image1.jpg">
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <i class="fa fa-map-marker" aria-hidden="true"> 673 Quirino Highway, San Bartolome, Novaliches, Quezon City</i>
+        <br> <i class="fa fa-phone" aria-hidden="true"> (02) 8806-3049</i>
+        <div class="icons">
+            <a href="https://www.facebook.com/qcu1994" target="_blank">
+            <i class="fa fa-facebook"></i>
+            </a>
+            <a href="https://x.com/qcutimes" target="_blank">
+            <i class="fa fa-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com/quezoncityu/" target="_blank">
+            <i class="fa fa-instagram"></i>
+            </a>
+        </div>
+        <p>© 2025 Quezon City University</p>
+    </section>
+
+    <!--JavaScript for Toggle Menu-->
+
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
